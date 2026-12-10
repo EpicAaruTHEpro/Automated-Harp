@@ -14,6 +14,16 @@ This project uses an Arduino Mega and seven servos to pluck harp strings tuned f
 | Music | [“Married Life” lead-sheet image](Music/Married-Life-Lead-Sheet.jpg) · [MuseScore arrangement](https://musescore.com/achesonpiano/scores/6653233) |
 | Firmware | [Arduino sketch](final_proj/final_proj.ino) · [Note-to-pin mapping](final_proj/keys.h) |
 
+## Prototype photos
+
+- [Top view](Demo/Top-View.jpg)
+- [Electronics-side view](Demo/Electronics-Side-View.jpg)
+- [Plucking-side view](Demo/Plucking-Side-View.jpg)
+- [Tuning pegs](Demo/Tuning-Pegs-Close-Up.jpg)
+- [Servo pluckers](Demo/Servo-Pluckers-Close-Up.jpg)
+- [String anchors](Demo/String-Anchors-Close-Up.jpg)
+- [Arduino and wiring](Demo/Arduino-Wiring-Close-Up.jpg)
+
 ## Run the harp
 
 1. Wire the seven servos and pushbutton using the [wiring diagram](Electronics/circuit-for-automated-harp.png). The servo signals use digital pins 46–52, and the pushbutton uses digital pin 53. Use the separate 5 V servo supply shown in the diagram and connect its ground to the Arduino ground.
